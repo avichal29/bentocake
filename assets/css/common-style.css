@@ -28,10 +28,31 @@ Version: 1.0
     # base  CSS
 ====================
 
-----*/
+/* ===== Import Custom Fonts ===== */
+@font-face {
+  font-family: 'NeuzeitGroteskLight';
+  src: url('../fonts/fonnts.com-Neuzeit_Grotesk_Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NeuzeitGroteskCondBlack';
+  src: url('../fonts/fonnts.com-Neuzeit_Grotesk_Cond_Black.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NeuzeitGroteskExtCondBlack';
+  src: url('../fonts/fonnts.com-Neuzeit_Grotesk_ExtCond_Black.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
 /* Base CSS */
 :root {
-  --primary-color: #f79500;;
+  --primary-color: #f79500;
   --heading-color: #2D4443;
   --primary-black-color: #2D4443;
   --black-dark-color: #0A0A0A;
@@ -40,10 +61,13 @@ Version: 1.0
   --text-color: #2D4443;
   --border-color: #E9E9E9;
   --rating-color: #FF9F1A;
-  --primary-yellow:#FFDE59;
-  --heading-font: "Marcellus", serif;
-  --body-font: "Roboto", sans-serif;
+  --primary-yellow: #FFDE59;
+
+  /* Apply Custom Fonts */
+  --heading-font: 'NeuzeitGroteskCondBlack', serif;
+  --body-font: 'NeuzeitGroteskLight', sans-serif;
 }
+
 
 html {
   font-size: 100%;
