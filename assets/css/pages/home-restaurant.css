@@ -106,7 +106,7 @@ Version: 1.0
 }
 
 .bistly-counter-item .content h2 {
-  color: var(--white-color);
+  color: var(--primary-black-color);
   font-size: 64px;
   line-height: 1;
 }
