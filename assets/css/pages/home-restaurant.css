@@ -51,38 +51,63 @@ Version: 1.0
   position: absolute;
   z-index: -1;
 }
-@media screen and (max-width: 1199.98px) {
+@media screen and (max-width: 767.98px) {
   .rs-hero .hero-image {
     display: none;
   }
 }
 .rs-hero .hero-image img {
   border-radius: 400px 400px 0px 0px;
+  max-width: 100%;
+  height: auto;
 }
 .rs-hero .hero-image.image_one {
   top: 20%;
   left: 100px;
+  max-width: 340px;
 }
 @media (max-width: 1650px) {
   .rs-hero .hero-image.image_one {
-    max-width: 380px;
+    max-width: 280px;
     left: 30px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .rs-hero .hero-image.image_one {
+    max-width: 180px;
+    left: 15px;
   }
 }
 .rs-hero .hero-image.image_two {
   position: absolute;
   bottom: 0;
   right: 100px;
+  max-width: 260px;
 }
 @media (max-width: 1650px) {
   .rs-hero .hero-image.image_two {
-    max-width: 380px;
+    max-width: 210px;
     right: 30px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .rs-hero .hero-image.image_two {
+    max-width: 130px;
+    right: 15px;
   }
 }
 
 .hero-content .sub-head {
   margin-bottom: 40px;
+  display: none;
+}
+@media screen and (max-width: 767.98px) {
+  .hero-content .sub-head {
+    display: block;
+    max-width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 .hero-content h1 {
   color: var(--primary-black-color);
@@ -158,8 +183,29 @@ Version: 1.0
     font-size: 42px;
   }
 }
+.rs-about .bistly-image img {
+  max-width: 100%;
+  height: auto;
+}
+.rs-about .bistly-image.image-one img {
+  max-width: 350px;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
 .rs-about .bistly-image.image-two img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
   border-radius: 200px 200px 0px 0px;
+}
+@media screen and (max-width: 767.98px) {
+  .rs-about .bistly-image.image-one img {
+    max-width: 260px;
+  }
+  .rs-about .bistly-image.image-two img {
+    max-width: 280px;
+  }
 }
 
 .image-radius img {
@@ -402,6 +448,11 @@ Version: 1.0
 }
 
 /* Booking Section */
+.rs-booking {
+  background-position: center center;
+  background-size: cover;
+  min-height: 350px;
+}
 .rs-booking:after {
   position: absolute;
   top: 0;
@@ -409,7 +460,7 @@ Version: 1.0
   content: "";
   width: 100%;
   height: 100%;
-  background-color: rgba(45, 68, 67, 0.5);
+  background-color: rgba(45, 68, 67, 0.45);
   z-index: -1;
 }
 

@@ -915,7 +915,16 @@ label {
           justify-content: space-between;
 }
 .header-navigation .site-branding {
-  max-width: 200px;
+  max-width: 80px;
+}
+.header-navigation .site-branding img {
+  width: 100%;
+  height: auto;
+}
+@media screen and (max-width: 767.98px) {
+  .header-navigation .site-branding {
+    max-width: 60px;
+  }
 }
 .header-navigation .main-menu ul > li {
   display: inline-block;
